@@ -1,8 +1,8 @@
 # Math Town privacy policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
-Math Town (app ID com.sgkar.mathtown) is a math game for children, made by SGKAR. **We do not collect, receive, share or sell any data about you or your child.**
+Math Town (app ID com.sgkar.mathtown) is a math game for children, made by SGKAR. **We do not collect or sell any data ourselves. The game shows ads from Google, and Google receives some device data for them, as explained under Ads.**
 
 ## What the game saves on your device
 
@@ -24,12 +24,17 @@ If backup is switched on in your device settings, Android may include the saved 
 
 When reading aloud is used, the game passes the words of the question, hint or answer to the text-to-speech service on your device. Your child's name is never passed on. Depending on the voice you have installed, that service may use the internet under its own privacy policy. You can switch reading aloud off in the game's settings.
 
+## Ads
+
+Small ads from Google (AdMob) appear only on the screens after a game, never during a question. We ask Google to treat every player as a child: ads for general audiences only, not based on interests, and the advertising ID is switched off. To show ads, measure them and prevent fraud, Google automatically receives the internet address (which can show the rough area), other device or app identifiers, how the app and ads are used, and technical data such as crashes. We never pass on the name or the game progress. Without the internet there are no ads and the game still works.
+
+More about this: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+
 ## What the game does not have
 
-- no ads, and nothing to buy inside the game
+- nothing to buy inside the game
 - no accounts, chat or links to social media
-- no analytics or tracking tools
-- no access to the internet, location, camera, microphone, contacts or photos
+- no access to GPS location, camera, microphone, contacts or photos
 
 ## Deleting the saved data
 
@@ -37,7 +42,7 @@ Uninstall the game, or clear its storage in your device settings. If you use dev
 
 ## Children
 
-The game is made for children. Because we do not collect any personal information, there is nothing about your child for us to show, change or delete. Parents are welcome to contact us with any question.
+The game is made for children. We ourselves hold no information about your child, so there is nothing for us to show, change or delete. Parents are welcome to contact us with any question, also about the ads.
 
 ## Changes
 
