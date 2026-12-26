@@ -1,60 +1,67 @@
-# Privacy Policy
+# Privacy Policy – Japan Trip
 
-**Effective Date:** September 29, 2026
+**Effective date:** December 26, 2026
 
-This privacy policy applies to the Japan Guide app (hereby referred to as "Application") for mobile devices that was created as a Free service. This service is intended for use "AS IS".
+This policy explains what data the Japan Trip app for Android ("the app", package `com.japan.guide.app`), published by SGKAR, collects and how it is used. The app is free and shows no ads.
 
-## Information Collection and Use
+## Data that stays on your device
 
-The Application collects information when you download and use it. This information may include information such as:
-* Your device's Internet Protocol address (e.g. IP address)
-* The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-* The time spent on the Application
-* The operating system you use on your mobile device
+- Your trip plan, dates, hotels, notes, packing list and shopping list.
+- Your app preferences, such as language and how the app addresses you.
+- Your precise or approximate location. If you turn on "near me", the app uses your location to sort places by distance and show you on the map. We do not send your location coordinates to our servers. When the map is centred near you, the map provider receives requests for that area of the map (see below).
 
-The Application requires you to provide certain personally identifiable information to function properly, including but not limited to:
-* **Authentication Data:** We use Google Sign-In and Firebase Authentication to securely manage your account.
-* **Location Data:** The Application collects your location data to provide map features and show nearby places using Google Maps and Google Places APIs. This data is only collected if you grant the necessary permissions.
-* **Biometric Data:** The Application may use device-level biometric authentication (e.g., fingerprint or face unlock) for secure access. Biometric data is stored securely on your device and is not transmitted to our servers.
+If Android backup is turned on for your device, Android may include the app's local data in the backup in your own Google account. We have no access to that backup.
 
-## Third-Party Access
+## Data we collect
 
-Only aggregated, anonymized data is periodically transmitted to external services to help the developer improve the Application and their service. The Application uses third-party services that may collect information used to identify you.
+**When you add your own place**
 
-Link to the privacy policy of third-party service providers used by the Application:
-* [Google Play Services](https://policies.google.com/privacy)
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-* [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-* [Google Maps and Places APIs](https://policies.google.com/privacy)
+The app saves the place on your device and asks you to sign in with Google. If you sign in, we receive your Google account's basic details (email address, name and profile picture) and a user ID through Firebase Authentication. The place you added (name, description, category, coordinates and other details you entered) is then sent to us with your email address, so that we can review it. Approved places may be shown to all users, without your email address. If you do not sign in, the place stays on your device.
 
-## Data Storage
+**When you like or dislike a place**
 
-Your preferences and saved places may be stored in a local database (Room Database) on your device. Some user data may also be synced to our secure cloud database (Firebase Firestore) to allow you to access your information across multiple devices.
+If you are not signed in, the app creates an anonymous user ID. We store your vote with your user ID so that each user is counted once.
+
+**When you search for a place**
+
+The text you type is sent to Geoapify, which returns matching places.
+
+**When you use the app**
+
+Google Analytics for Firebase collects usage information, such as app opens, screens viewed and session length; device and app information; an app instance ID; the Android advertising ID, where available; and an approximate location derived from your IP address. We use this to understand how the app is used. We do not use it to show ads.
+
+Firebase also processes IP addresses to provide its services and to protect sign-in from abuse.
+
+## Services we use
+
+| Service | What it does | Privacy information |
+| --- | --- | --- |
+| Firebase Authentication, Cloud Firestore and Google Analytics (Google) | Sign-in, storing submitted places and votes, usage statistics | [Firebase](https://firebase.google.com/support/privacy) |
+| Geoapify | Place search | [Geoapify](https://www.geoapify.com/privacy-policy/) |
+| Esri ArcGIS Online | Map images. Receives your IP address and the map area you view | [Esri](https://www.esri.com/en-us/privacy/overview) |
+
+We do not sell your data. Links to other apps and websites, such as Google Maps, WhatsApp and booking sites, open outside the app and follow their own policies.
 
 ## Security
 
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security. All data transmitted to our cloud database (Firebase) is encrypted in transit and at rest.
+Data sent to Firebase, Geoapify and Esri is encrypted in transit.
 
-## Links to Other Sites
+## Keeping and deleting your data
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+We keep your account, submitted places and votes until you ask us to delete them or we no longer need them.
 
-## Children's Privacy
+To delete your account and the data linked to it, email **znbh546@gmail.com** from the address you signed in with and ask for deletion. We will delete your account, your votes and your email address from the places you submitted. Places that were already approved may stay in the app without any link to you.
 
-These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.
+You can delete the data stored on your device by clearing the app's storage or uninstalling the app. You can reset or delete your advertising ID in your Android settings.
 
-## Changes to This Privacy Policy
+## Children
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+The app is not directed at children under 13, and we do not knowingly collect their personal data. If you believe a child has given us personal data, contact us and we will delete it.
 
-These changes are effective immediately after they are posted on this page.
+## Changes
 
-## Data Retention and Deletion
+We will post any changes on this page and update the effective date.
 
-We will retain your personal information only for as long as is necessary for the purposes set out in this Privacy Policy. 
+## Contact
 
-**Account Deletion:** You have the right to request the deletion of your account and associated personal data. You can delete your account directly from within the Application's settings menu. Alternatively, you may contact us using the information provided below to request data deletion. Upon request, we will delete your account and remove your personal information from our active databases (e.g., Firebase Firestore and Authentication).
-
-## Contact Us
-
-If you have any questions or suggestions about our Privacy Policy, or if you wish to request the deletion of your data, do not hesitate to contact us at: **znbh546@gmail.com**
+**znbh546@gmail.com**
